@@ -1,8 +1,7 @@
 {
-  "/page": "app/page.js",
   "/services/[service]/page": "app/services/[service]/page.js",
-  "/services/chatbots/page": "app/services/chatbots/page.js",
   "/services/voice-agents/page": "app/services/voice-agents/page.js",
-  "/qualification/page": "app/qualification/page.js",
-  "/automation/page": "app/automation/page.js"
+  "/services/chatbots/page": "app/services/chatbots/page.js",
+  "/automation/page": "app/automation/page.js",
+  "/qualification/page": "app/qualification/page.js"
 }
