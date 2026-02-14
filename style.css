@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --waxon-bg: #0f2414;
+  --waxon-accent: #00ff40;
+  --waxon-text-muted: #8dce9d;
+}
+
+@theme {
+  --color-waxon-bg: var(--waxon-bg);
+  --color-waxon-accent: var(--waxon-accent);
+  --color-waxon-text: var(--waxon-text-muted);
+}
+
+body {
+  background-color: var(--waxon-bg);
+  color: white;
+  overflow-x: hidden;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--waxon-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #204b2b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--waxon-accent);
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Magnetic/Interactive Button Effect */
+.btn-premium {
+  position: relative;
+  overflow: hidden;
+  transition: all 300ms ease-out;
+}
+
+.btn-premium::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(100%);
+  transition: transform 300ms ease-out;
+}
+
+.btn-premium:hover::before {
+  transform: translateY(0);
+}
+
+/* Smooth scroll styling */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
